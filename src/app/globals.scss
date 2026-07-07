@@ -1,0 +1,174 @@
+/* =========================
+   RESET / BASE
+========================= */
+
+*,
+*::before,
+*::after {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+html {
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 15px;
+  }
+}
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--foreground);
+  background: var(--background);
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-weight: inherit;
+  color: inherit;
+}
+p {
+  margin: 0;
+}
+
+/* =========================
+   APP LAYOUT
+========================= */
+
+.app {
+  min-height: 100vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+/* =========================
+   LAYOUT HELPERS
+========================= */
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+/* =========================
+   TYPOGRAPHY SYSTEM
+========================= */
+
+.h1 {
+  font-size: var(--h1-size);
+  line-height: var(--h1-line);
+  font-weight: var(--font-bold);
+  color: var(--text-title);
+  letter-spacing: -0.02em;
+}
+
+.h2 {
+  font-size: var(--h2-size);
+  line-height: var(--h2-line);
+  font-weight: var(--font-bold);
+  color: var(--text-title);
+  letter-spacing: -0.01em;
+}
+
+.h3 {
+  font-size: var(--h3-size);
+  line-height: var(--h3-line);
+  font-weight: var(--font-semibold);
+  color: var(--text-title);
+}
+
+p {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+}
+
+.text {
+  font-size: var(--text-base);
+  line-height: var(--text-base-line);
+  color: var(--text-title);
+}
+
+.text-sm {
+  font-size: var(--text-sm);
+  line-height: var(--text-sm-line);
+  color: var(--text-subtitle);
+}
+
+.text-xs {
+  font-size: var(--text-xs);
+  line-height: var(--text-xs-line);
+  color: var(--text-subtitle);
+}
+
+.text-muted {
+  color: var(--text-subtitle);
+}
+
+/* =========================
+   LINKS / INTERACTION
+========================= */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* =========================
+   FOCUS 
+========================= */
+
+:focus-visible {
+  outline: 2px solid var(--gradient-violet);
+  outline-offset: 2px;
+}
+
+/* =========================
+   SELECTION
+========================= */
+
+::-moz-selection {
+  background: rgba(152, 16, 250, 0.2);
+}
+
+::selection {
+  background: rgba(152, 16, 250, 0.2);
+}
+
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  &__main {
+    flex: 1;
+  }
+}

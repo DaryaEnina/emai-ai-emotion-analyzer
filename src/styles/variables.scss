@@ -1,0 +1,113 @@
+:root {
+/* ============ BASE ============ */
+--background: #f9faff;
+--foreground: #131423;
+--muted-foreground: #5f6274;
+--border: #e2e4ef;
+
+/* ============ BRAND ============ */
+--primary: #6159e1;
+
+/* ============ GRADIENTS ============ */
+--gradient-violet: #9810fa;
+--gradient-purple: #8300ff;
+--gradient-blue: #00a6f4;
+--gradient-pink: #f664bb;
+
+--gradient-main: linear-gradient(
+90deg,
+var(--gradient-violet),
+var(--gradient-purple),
+var(--gradient-pink)
+);
+
+/* ============ SURFACES ============ */
+--bg-violet: #e6c7f8;
+--bg-pink: #ffd1e7;
+--bg-blue: #dbeafe;
+
+--surface: #ffffff;
+--surface-soft: #ffffffb3;
+--surface-glass: #ffffff66;
+
+--border-light: #0000000f;
+--border-soft: #0000001a;
+
+/* ============ TEXT COLORS ============ */
+--text-title: #1f1f1f;
+--text-subtitle: #62748e;
+--text-white: #ffffff;
+--text-pink: #ff00f6;
+/* ============ TYPOGRAPHY SCALE ============ */
+--font-family-base: Inter, sans-serif;
+
+--text-xs: 0.75rem;
+--text-sm: 0.875rem;
+--text-base: 1rem;
+--text-lg: 1.125rem;
+--text-xl: 1.25rem;
+--text-2xl: 1.5rem;
+--text-3xl: 1.875rem;
+--text-4xl: 2.25rem;
+--text-5xl: 3rem;
+--text-6xl: 3.75rem;
+
+/* ============ HEADINGS ============ */
+
+--h1-size: var(--text-6xl);
+--h1-line: 1.1;
+
+--h2-size: var(--text-4xl);
+--h2-line: 1.2;
+
+--h3-size: var(--text-2xl);
+--h3-line: 1.3;
+
+/* ============ TEXT LINE HEIGHTS ============ */
+--text-base-line: 1.5;
+--text-sm-line: 1.4;
+--text-xs-line: 1.4;
+
+--leading-tight: 1.1;
+--leading-normal: 1.5;
+
+--font-regular: 400;
+--font-medium: 500;
+--font-semibold: 600;
+--font-bold: 700;
+
+/* ============ SPACING ============ */
+
+/* BASE SCALE */
+--space-1: 4px;
+--space-2: 8px;
+--space-3: 12px;
+--space-4: 16px;
+--space-5: 24px;
+--space-6: 32px;
+--space-8: 48px;
+--space-10: 64px;
+
+/* ============ RADIUS ============ */
+--radius-md: 12px;
+--radius-lg: 16px;
+--radius-2xl: 20px;
+
+/* ============ SHADOWS ============ */
+--shadow-sm: 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+
+--shadow-md:
+0 10px 15px -3px rgba(0, 0, 0, 0.15), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+
+--shadow-lg:
+0 20px 30px -10px rgba(124, 58, 237, 0.25),
+0 8px 12px -6px rgba(124, 58, 237, 0.2);
+
+/* ============ MOTION ============ */
+--transition-fast: 0.15s;
+--transition-normal: 0.2s;
+--transition-slow: 0.35s;
+
+--ease-out: cubic-bezier(0, 0, 0.2, 1);
+--ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+}
